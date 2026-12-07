@@ -28,6 +28,8 @@ Founded in 2017 and headquartered in San Francisco. Live in San Francisco and To
 - [Platform: fleet operations software for AV operators](https://autzu.com/platform)
 - [Partnerships](https://autzu.com/partnerships)
 - [Blog: autonomous deployment, operations and infrastructure](https://autzu.com/blog)
+- [Guide: autonomous vehicle deployment, how a fleet goes into service](https://autzu.com/blog/autonomous-vehicle-deployment)
+- [Guide: what is an autonomous fleet operator?](https://autzu.com/blog/autonomous-fleet-operator)
 - [Careers](https://autzu.com/careers)
 
 If you operate vehicles, develop AV technology or run a network, we want to hear from you: partnerships@autzu.com
